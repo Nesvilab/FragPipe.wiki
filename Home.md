@@ -1,3 +1,5 @@
+# Usage Notes
+
 ## Decoy proteins
 Philosopher packs many TPP tools, and they require specific designation of _decoy_ proteins. The identifier __MUST__ be a prefix, usually followed by an underscore, e.g. for a sequence like:  
 `sp|Q8I6R7|ACN2_ACAGO Acanthoscurrin-2 (Fragment) OS=Acanthoscurria gomesiana GN=acantho2 PE=1 SV=1`  
