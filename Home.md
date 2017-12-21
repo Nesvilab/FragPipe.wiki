@@ -8,3 +8,8 @@ the correct way to mark it as a decoy with a prefix `rev` is:
 
 If you're using a different prefix, e.g. "_asdf_", you will need to inform PeptideProphet about it. On the corresponding tab change the text field "Command line parameters": `--decoy asdf`. Note that the string itself is not enclosed in parenthesis,
 `--decoy "asdf"` __WILL NOT__ work.
+
+## If something is not working on Linux
+- Check file permissions on downloaded MSFragger and Philosopher binaries, you need to have execution permissions.
+
+
