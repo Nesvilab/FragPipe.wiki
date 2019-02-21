@@ -5,4 +5,4 @@
     * [Python](Python)
   * Troubleshooting
     * [Decoys](Decoys)
-    * [Running on Linux](Running on Linux)
+    * [Running on Linux](Running-on-Linux)
