@@ -1,6 +1,6 @@
   * User documentation
     * [Introduction](Home)
-  * Requirements
+  * Dependencies
     * [Java](Java)
     * [Python](Python)
   * Troubleshooting
